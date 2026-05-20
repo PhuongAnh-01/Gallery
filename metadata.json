@@ -1,0 +1,6 @@
+{
+  "name": "FPT University Interactive Gallery",
+  "description": "An immersive, museum-style interactive digital exhibition gallery featuring FPT University's landmarks, statues, and academic facilities with a premium layout inspired by Victoria Miro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
